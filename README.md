@@ -1,15 +1,15 @@
 # Maison Zola
 
-A premium bespoke tailoring demo website for a Liberian-based West African luxury fashion house. Built as a portfolio piece to attract high-end clients locally and across the diaspora.
+A premium bespoke tailoring **demo / template website** for a fictional Liberian-based West African luxury fashion house. The brand, pieces, prices and studio details are invented to demonstrate the design and shopping experience; this is not a live store.
 
-**Live:** [maison-zola.vercel.app](https://maison-zola.vercel.app)  
+**Live demo:** [maison-zola.vercel.app](https://maison-zola.vercel.app)
 **Stack:** Next.js 16.2 · TypeScript · Tailwind CSS v4 · shadcn/ui · Framer Motion
 
 ---
 
 ## Overview
 
-Maison Zola presents bespoke African tailoring with a premium, editorial aesthetic. The site is designed to communicate craft, cultural depth, and quiet confidence — targeting diaspora clients and local high-end customers in Monrovia, Liberia.
+Maison Zola presents bespoke African tailoring with a premium, editorial aesthetic. The site is designed to communicate craft, cultural depth, and quiet confidence, targeting diaspora clients and local high-end customers in Monrovia, Liberia.
 
 ---
 
@@ -17,10 +17,10 @@ Maison Zola presents bespoke African tailoring with a premium, editorial aesthet
 
 | Route | Description |
 |---|---|
-| `/` | Home — hero, brand highlights, featured collection, bespoke CTA |
+| `/` | Home: hero, brand highlights, featured collection, bespoke CTA |
 | `/collections` | Full lookbook with category filtering |
 | `/collections/[slug]` | Individual piece detail with fabric info and related pieces |
-| `/bespoke` | Bespoke tailoring service — process, pricing tiers, CTA |
+| `/bespoke` | Bespoke tailoring service: process, pricing tiers, CTA |
 | `/about` | Brand story, founder, studio values |
 | `/contact` | Enquiry form with validation and contact info |
 
@@ -34,6 +34,7 @@ Maison Zola presents bespoke African tailoring with a premium, editorial aesthet
 - **Animation:** Framer Motion
 - **Fonts:** Cormorant Garamond · Playfair Display · DM Sans (via `next/font/google`)
 - **Form:** react-hook-form + zod v4
+- **Icons:** Lucide React
 - **Deployment:** Vercel
 
 ---
@@ -101,7 +102,9 @@ components/
     PieceCard.tsx
 
 lib/
-  data/collections.ts
+  data/
+    collections.ts
+    home.ts
 
 types/
   index.ts
@@ -114,12 +117,12 @@ public/
     hero-1.jpeg · hero-2.jpeg
     founder.jpeg · interior.jpeg
     collections/
-      men-1.jpeg → men-4.jpeg
-      women-1.jpeg → women-4.jpeg
-      ceremonial-1.jpeg → ceremonial-4.jpeg
-      rtw-1.jpeg → rtw-4.jpeg
+      men-1.jpeg to men-4.jpeg
+      women-1.jpeg to women-4.jpeg
+      ceremonial-1.jpeg to ceremonial-4.jpeg
+      rtw-1.jpeg to rtw-4.jpeg
     bespoke/
-      process-1.jpeg → process-4.jpeg
+      process-1.jpeg to process-4.jpeg
 ```
 
 ---
@@ -141,7 +144,7 @@ npm run build
 
 ## Data
 
-All collection data is static mock data in `lib/data/collections.ts`. No database. 16 pieces across 4 categories: Men, Women, Ceremonial, Ready to Wear.
+All collection data is static mock data in `lib/data/collections.ts`. No database, no checkout, no real orders. 16 pieces across 4 categories: Men, Women, Ceremonial, Ready to Wear.
 
 To add or edit pieces, update the `pieces` array in `lib/data/collections.ts`. Each piece follows the `Piece` type defined in `types/index.ts`.
 
@@ -149,7 +152,7 @@ To add or edit pieces, update the `pieces` array in `lib/data/collections.ts`. E
 
 ## Deployment
 
-Deployed on Vercel. Push to `main` branch triggers automatic deployment.
+Deployed on Vercel as a demo. Push to `main` branch triggers automatic deployment.
 
 ```bash
 git add .
@@ -161,4 +164,4 @@ git push
 
 ## Credits
 
-Built by [Robert Dominic](https://linkedin.com/in/robertdominic) · WebNova Studio · Monrovia, Liberia
+Built by [Robert Dominic](https://linkedin.com/in/robertdominic) · Monrovia, Liberia
